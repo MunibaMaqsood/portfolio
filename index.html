@@ -56,11 +56,12 @@ section{margin:34px 0}
 .s-prog{color:var(--gold)}.s-prog .dot{background:var(--gold)}
 .s-dev{color:var(--pink)}.s-dev .dot{background:var(--pink)}
 .skill h3{color:var(--cyan)}
+a.res{text-decoration:none;color:inherit;display:block}a.res:hover{border-color:var(--cyan)}
 .goals{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .goals li{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:10px;padding:13px 16px}
 .contact{background:radial-gradient(ellipse at 90% 0%,#214767 0,transparent 60%),var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px}
 .contact .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.footer{color:var(--muted);border-top:1px solid var(--line);margin-top:30px;padding-top:20px;font-size:12px}
+.facts .card span{display:block}table td{padding:8px;border-top:1px solid var(--line)}.footer{color:var(--muted);border-top:1px solid var(--line);margin-top:30px;padding-top:20px;font-size:12px}
 @media(max-width:980px){.layout{grid-template-columns:220px minmax(0,1fr)}.hero{grid-template-columns:1fr}}
 @media(max-width:680px){.layout{display:block}.side{position:static;height:auto;padding:14px}.nav{display:none;margin:12px 0 0}.nav.open{display:flex}.mobile{display:inline-block;margin-top:10px}.main{padding:15px}h1{letter-spacing:-1px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -76,10 +77,13 @@ section{margin:34px 0}
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#top"><small>00</small>Home</a>
       <a href="#about"><small>01</small>About</a>
-      <a href="#skills"><small>02</small>Skills</a>
-      <a href="#projects"><small>03</small>Projects</a>
-      <a href="#goals"><small>04</small>Goals</a>
-      <a href="#contact"><small>05</small>Contact</a>
+      <a href="#education"><small>02</small>Education</a>
+      <a href="#skills"><small>03</small>Skills</a>
+      <a href="#projects"><small>04</small>Projects</a>
+      <a href="#learn"><small>05</small>Learning</a>
+      <a href="#cdao"><small>06</small>CDAO 2027</a>
+      <a href="#goals"><small>07</small>Goals</a>
+      <a href="#contact"><small>08</small>Contact</a>
     </nav>
   </aside>
 
@@ -120,25 +124,71 @@ section{margin:34px 0}
         <div class="card"><span>Department</span><strong>CASPAM</strong></div>
         <div class="card"><span>Roll no.</span><strong>BSE-23-04</strong></div>
         <div class="card"><span>Focus</span><strong>ML, RAG, automation</strong></div>
+        <div class="card"><span>CGPA</span><strong>3.65 / 4.00</strong></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="head"><small>02</small><h2>Education and experience</h2></div>
+      <div class="card">
+        <p>Detail-oriented and analytical BS Mathematics student with strengths in quantitative data analysis, financial ledger balancing and numerical precision. Aiming for Data Analyst and Accountant roles that use mathematical frameworks, advanced spreadsheet modelling and business logic.</p>
+        <div class="btnrow" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <a class="btn primary" href="Muniba_Maqsood_CV.pdf">Download CV (PDF)</a>
+          <a class="btn" href="internship-certificate.pdf">Internship certificate (PDF)</a>
+        </div>
+      </div>
+
+      <h3 style="margin-top:20px">Experience</h3>
+      <div class="cards">
+        <article class="card"><div class="status s-built"><span class="dot"></span>Internship · Completed</div>
+          <h3>Accounts Manager (intern)</h3>
+          <p>A.A Rehman Builders (Pvt) Ltd, Rahim Yar Khan Branch, a government contractor, engineering and supply company.</p>
+          <p>23 July 2026 – 11 September 2026</p>
+          <span class="tag">Accounts</span><span class="tag">Ledger balancing</span><span class="tag">Excel</span></article>
+        <article class="card"><div class="status s-built"><span class="dot"></span>Academic project</div>
+          <h3>Lead Analyst: quantitative data analysis</h3>
+          <p>Applied statistical models to structured datasets to find variance, growth trends and correlations, and used Excel formulas, pivot tables and clear chart layouts to streamline the work.</p>
+          <span class="tag">Statistics</span><span class="tag">Excel</span><span class="tag">Visualisation</span></article>
+      </div>
+
+      <h3 style="margin-top:20px">Education</h3>
+      <div class="cards">
+        <article class="card"><div class="status s-prog"><span class="dot"></span>2023 – 2027</div>
+          <h3>BS Mathematics (4 years, Hons)</h3>
+          <p>Bahauddin Zakariya University, Multan. CGPA 3.65 / 4.00 after 6 semesters; now in the 7th semester.</p>
+          <span class="tag">Statistical modelling</span><span class="tag">Linear algebra</span><span class="tag">Calculus</span><span class="tag">Numerical analysis</span><span class="tag">Operational research</span></article>
+        <article class="card"><div class="status s-built"><span class="dot"></span>2022</div>
+          <h3>FSc Pre-Engineering</h3>
+          <p>Govt. Graduate College for Women, Rajanpur. 766 / 1100 marks (69.64%).</p></article>
+        <article class="card"><div class="status s-built"><span class="dot"></span>2020</div>
+          <h3>Matriculation (Science)</h3>
+          <p>Govt. Girls High School No. 1, Rajanpur. 779 / 1100 marks (70.82%), Grade A.</p></article>
+      </div>
+
+      <h3 style="margin-top:20px">Languages</h3>
+      <div class="cards">
+        <div class="card"><strong>English</strong><p>Professional</p></div>
+        <div class="card"><strong>Urdu</strong><p>Native</p></div>
+        <div class="card"><strong>Saraiki</strong><p>Native / conversational</p></div>
       </div>
     </section>
 
     <section id="skills">
-      <div class="head"><small>02</small><h2>Skills</h2></div>
+      <div class="head"><small>03</small><h2>Skills</h2></div>
       <div class="cards">
         <div class="card skill"><h3>Machine learning</h3>
           <span class="tag">Regression</span><span class="tag">Classification</span><span class="tag">Random Forest</span><span class="tag">Decision trees</span><span class="tag">Gini impurity</span><span class="tag">Model evaluation</span></div>
         <div class="card skill"><h3>Programming</h3>
-          <span class="tag">Python</span><span class="tag">VS Code</span><span class="tag">Data processing</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+          <span class="tag">Python</span><span class="tag">VS Code</span><span class="tag">MATLAB</span><span class="tag">Data processing</span><span class="tag">HTML5</span><span class="tag">CSS layouts</span><span class="tag">Dashboard UI</span></div>
         <div class="card skill"><h3>AI applications</h3>
           <span class="tag">RAG</span><span class="tag">LLMs</span><span class="tag">Embeddings</span><span class="tag">Vector databases</span><span class="tag">Ollama</span></div>
         <div class="card skill"><h3>Tools and business</h3>
-          <span class="tag">n8n</span><span class="tag">ERP concepts</span><span class="tag">GitHub</span><span class="tag">Vercel</span></div>
+          <span class="tag">n8n</span><span class="tag">ERP concepts</span><span class="tag">GitHub</span><span class="tag">Vercel</span><span class="tag">MS Excel (advanced)</span><span class="tag">Ledger balancing</span><span class="tag">MS Word</span><span class="tag">PowerPoint</span></div>
       </div>
     </section>
 
     <section id="projects">
-      <div class="head"><small>03</small><h2>Projects</h2></div>
+      <div class="head"><small>04</small><h2>Projects</h2></div>
       <div class="cards">
         <article class="card"><div class="status s-prog"><span class="dot"></span>In progress</div>
           <h3>Demand prediction and replenishment</h3>
@@ -162,8 +212,33 @@ section{margin:34px 0}
 
         <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
           <h3>ExamDesk: online exam website</h3>
-          <p>A website for conducting exams online, with a timer, three question types, instant marking and an exam builder. <a href="https://munibamaqsood.github.io/examdesk-website/">View the live site</a>.</p>
+          <p>A website for conducting exams online, with a timer, three question types, instant marking and an exam builder. <a href="https://examdesk-website.vercel.app/">View the live site</a> or the <a href="https://munibamaqsood.github.io/examdesk-website/">GitHub Pages version</a>.</p>
           <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></article>
+
+        <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
+          <h3>StudyMate AI</h3>
+          <p>An AI study assistant built in Google AI Studio. <a href="https://studymate-ai-6704.ai.studio">Open StudyMate AI</a>.</p>
+          <span class="tag">LLMs</span><span class="tag">AI Studio</span></article>
+
+        <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
+          <h3>AI Math Tutor</h3>
+          <p>A Streamlit app that helps students work through mathematics problems. <a href="https://munibas-math-tutor.streamlit.app/">Open the tutor</a>.</p>
+          <span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">LLMs</span></article>
+
+        <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
+          <h3>Student registration form</h3>
+          <p>An n8n form workflow that collects student registrations and automates the follow-up. <a href="https://muniba-25.app.n8n.cloud/form/student-registration">Open the form</a>.</p>
+          <span class="tag">n8n</span><span class="tag">Workflow automation</span></article>
+
+        <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
+          <h3>AI chatbot (Zapier)</h3>
+          <p>A no-code AI chatbot built with Zapier. <a href="https://ai-chatbot-b8b5a3.zapier.app">Chat with it</a>.</p>
+          <span class="tag">Zapier</span><span class="tag">Chatbot</span><span class="tag">No-code</span></article>
+
+        <article class="card"><div class="status s-built"><span class="dot"></span>Report</div>
+          <h3>7th semester progress report</h3>
+          <p>My Fall 2026 progress report: ML topics covered, deliverables and goals. <a href="progress-report.html">Read the report</a>.</p>
+          <span class="tag">BS Mathematics</span><span class="tag">Machine learning</span></article>
 
         <article class="card"><div class="status s-live"><span class="dot"></span>Live</div>
           <h3>This portfolio</h3>
@@ -172,8 +247,71 @@ section{margin:34px 0}
       </div>
     </section>
 
+    <section id="learn">
+      <div class="head"><small>05</small><h2>Learning resources</h2></div>
+      <p style="color:var(--muted);margin:0 0 14px">Free resources I use as a student, from <a href="https://drimranjavaid.com/">Dr. Imran Javaid</a>, Director of CASPAM, including the IJ Artifact Lab.</p>
+      <div class="cards">
+        <a class="card res" href="https://drimranjavaid.com/artifact-lab/"><span class="status s-live"><span class="dot"></span>Artifact Lab</span>
+          <h3>IJ Artifact Lab</h3><p>Interactive calculators for finance, inventory, forecasting and supplier choice, each with its model and limits.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/ml-digital-artifact-challenge.html"><span class="status s-live"><span class="dot"></span>Machine learning</span>
+          <h3>ML Digital Artifact Challenge</h3><p>Build and share an interactive machine learning artifact.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/lectures.html"><span class="status s-live"><span class="dot"></span>Course</span>
+          <h3>Course Materials</h3><p>Lectures, core formulations and labs for each course.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/learning.html"><span class="status s-live"><span class="dot"></span>Learn</span>
+          <h3>Learning Hub</h3><p>Learn, visualise, experiment and assess your progress.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/interactive-labs.html"><span class="status s-live"><span class="dot"></span>Labs</span>
+          <h3>Interactive Labs</h3><p>Browser-based experiments such as gradient descent.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/assessments/"><span class="status s-live"><span class="dot"></span>Assess</span>
+          <h3>Student Self-Check</h3><p>Check where you stand and what to study next.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/assessments/career-navigator/"><span class="status s-live"><span class="dot"></span>Career</span>
+          <h3>Career Navigator</h3><p>Explore career pathways for mathematics students.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/projects.html"><span class="status s-live"><span class="dot"></span>Projects</span>
+          <h3>Project Studio and Capstones</h3><p>Ideas and guidance for capstone and portfolio projects.</p></a>
+        <a class="card res" href="https://drimranjavaid.com/beyond-degrees/"><span class="status s-live"><span class="dot"></span>Beyond Degrees</span>
+          <h3>Beyond Degrees</h3><p>Interactive modules on thinking like an entrepreneur and creating value.</p></a>
+      </div>
+    </section>
+
+    <section id="cdao">
+      <div class="head"><small>06</small><h2>CDAO 2027: CASPAM Digital Artifact Olympiad</h2></div>
+      <div class="card">
+        <p>CDAO is an olympiad run by CASPAM at Bahauddin Zakariya University, Multan, where industry meets mathematics and AI. A digital artifact is a working app, dashboard, simulator or decision tool built on a mathematical model, not a report. The final is on <strong>Thursday, 15 April 2027</strong> in Multan.</p>
+        <p>The journey has five steps: explore and learn, define a real problem, build a mathematical model, make the digital artifact, and show measurable impact.</p>
+        <div class="btnrow" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+          <a class="btn primary" href="https://cdao-2027-web.onrender.com/">Visit the CDAO website</a>
+          <a class="btn" href="https://cdao-2027-web.onrender.com/#rules">Rules and key dates</a>
+          <a class="btn" href="https://cdao-2027-web.onrender.com/#video">Watch the event film</a>
+        </div>
+      </div>
+
+      <h3 style="margin-top:20px">Three streams</h3>
+      <div class="cards">
+        <div class="card skill"><h3>Industrial</h3><p>Tools for operational and business decisions, with a clear workflow fit and credible value.</p></div>
+        <div class="card skill"><h3>AI research</h3><p>Develop or evaluate AI methods, compare baselines, document limits and support reproducibility.</p></div>
+        <div class="card skill"><h3>Mathematical</h3><p>Tools for mathematical discovery, computation, modelling, visualisation or learning.</p></div>
+      </div>
+
+      <h3 style="margin-top:20px">Rules at a glance</h3>
+      <div class="cards">
+        <div class="card"><p><strong>Open to anyone:</strong> students of any institution, graduates and professionals. One team per person.</p></div>
+        <div class="card"><p><strong>Teams of up to 3,</strong> including any supervisor or mentor. The team leader submits.</p></div>
+        <div class="card"><p><strong>PKR 2,500 per participant.</strong> Observers can attend for the same fee.</p></div>
+        <div class="card"><p><strong>Independent ideas welcome.</strong> No customer is needed. State the indicator, baseline and target, and label results Measured or Projected.</p></div>
+      </div>
+
+      <h3 style="margin-top:20px">Judging rubric (100 points)</h3>
+      <div class="card scrolltable" style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead><tr><th style="text-align:left;padding:8px;color:var(--cyan)">Criterion</th><th style="text-align:left;padding:8px;color:var(--cyan)">Points</th></tr></thead>
+        <tbody><tr><td>Problem exploration and validation evidence</td><td>20</td></tr><tr><td>Clarity and importance of the problem</td><td>15</td></tr><tr><td>Mathematical model and reasoning</td><td>20</td></tr><tr><td>Functionality and usability of the digital artifact</td><td>20</td></tr><tr><td>Measurable or credibly projected value</td><td>15</td></tr><tr><td>Pitch and communication</td><td>10</td></tr></tbody></table>
+        <p>Each entry is scored by at least two independent judges.</p></div>
+
+      <h3 style="margin-top:20px">Prizes (per team, PKR 260,000 in total)</h3>
+      <div class="facts"><div class="card"><span>1st place</span><strong>PKR 100,000</strong></div><div class="card"><span>2nd place</span><strong>PKR 75,000</strong></div><div class="card"><span>3rd place</span><strong>PKR 50,000</strong></div><div class="card"><span>4th place</span><strong>PKR 25,000</strong></div><div class="card"><span>5th place</span><strong>PKR 10,000</strong></div></div>
+      <p style="color:var(--muted);font-size:12px">Registration and submission dates were still to be announced on the CDAO site when I added this section. Check the <a href="https://cdao-2027-web.onrender.com/#rules">official page</a> for current dates and fees.</p>
+    </section>
+
     <section id="goals">
-      <div class="head"><small>04</small><h2>What I am working towards</h2></div>
+      <div class="head"><small>07</small><h2>What I am working towards</h2></div>
       <ul class="goals">
         <li>Finish and refine the demand prediction and replenishment project.</li>
         <li>Launch a fully working RAG chatbot.</li>
@@ -184,13 +322,12 @@ section{margin:34px 0}
 
     <section id="contact">
       <div class="contact">
-        <div class="head"><small>05</small><h2>Let’s connect</h2></div>
-        <p class="muted" style="color:var(--muted);margin:0">I am open to internships, collaborations and conversations about machine learning and automation.</p>
+        <div class="head"><small>08</small><h2>Let’s connect</h2></div>
+        <p class="muted" style="color:var(--muted);margin:0">I am open to internships, collaborations and conversations about machine learning and automation. Email: <a href="mailto:munibamaqsood25@gmail.com">munibamaqsood25@gmail.com</a></p>
         <div class="btnrow">
           <a class="btn primary" href="https://github.com/munibamaqsood">GitHub</a>
-          <!-- Add your own links here, for example:
-          <a class="btn" href="mailto:you@example.com">Email</a>
-          <a class="btn" href="https://www.linkedin.com/in/your-profile">LinkedIn</a> -->
+          <a class="btn" href="mailto:munibamaqsood25@gmail.com">Email me</a>
+          <a class="btn" href="https://lnkd.in/p/ew4JbFTa">LinkedIn</a>
         </div>
       </div>
     </section>
